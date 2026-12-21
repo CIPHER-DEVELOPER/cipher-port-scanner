@@ -1,2 +1,5 @@
 scan_report_*.txt
 scan_report_*.json
+__pycache__/
+.pytest_cache/
+.ruff_cache/
